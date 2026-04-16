@@ -1,23 +1,34 @@
-# Yazilim Staj Projeleri
+# RST Yaz Staj Projeleri
 
-Bu repo, yazilim staji surecinde gelistirilen tum projeleri tek bir yerde toplamaktadir.
+Radar Sinyal Teknolojileri (RST) yazilim staji kapsaminda gelistirilen projeler.
 
 ## Projeler
 
-| Klasor | Aciklama |
-|--------|----------|
-| [RST-Yaz-Staj](./RST-Yaz-Staj/) | RST Yaz Staji calismalari |
-| [Radar-Verilerini-Siniflandirma](./Radar-Verilerini-Siniflandirma/) | Radar verilerinin siniflandirilmasi (Jupyter Notebook) |
-| [Radar-Bilesenleri-FFT-ve-Osc-Parametreleri](./Radar-Bilesenleri-FFT-ve-Osc-Parametreleri/) | Radar bilesenleri FFT ve Osilasyon parametreleri analizi |
-| [Mantik-Kapilar-ile-Yapay-Sinir-Agi-Modeli](./Mantik-Kapilar-ile-Yapay-Sinir-Agi-Modeli/) | Mantik kapilar kullanarak yapay sinir agi modeli |
-| [LFM-Sinyali-ve-FFT-Uygulamalari](./LFM-Sinyali-ve-FFT-Uygulamalari/) | LFM sinyali ve FFT uygulamalari |
-| [Yapay-Sinir-Agi-Modelleme-L1-L2](./Yapay-Sinir-Agi-Modelleme-L1-L2/) | Yapay sinir agi modelleme - L1 ve L2 katmanli |
-| [XOR-ile-Goruntu-Sifreleme-ve-Cozme](./XOR-ile-Goruntu-Sifreleme-ve-Cozme/) | XOR ile goruntu sifreleme ve cozme |
+### Radar & Sinyal Isleme
 
-## Teknolojiler
+| Proje | Aciklama | Teknoloji |
+|-------|----------|-----------|
+| [PDS-Dosya-Analizi](./PDS-Dosya-Analizi/) | PDS formatli radar dosyalarinin analizi | Python |
+| [Radar-Verilerini-Siniflandirma](./Radar-Verilerini-Siniflandirma/) | CNN ile radar sinyali siniflandirma | Python, Keras, Jupyter |
+| [Radar-Bilesenleri-FFT-ve-Osc-Parametreleri](./Radar-Bilesenleri-FFT-ve-Osc-Parametreleri/) | Radar bilesenleri ve FFT/osilasor parametreleri analizi | Teknik Dokuman |
+| [LFM-Sinyali-ve-FFT-Uygulamalari](./LFM-Sinyali-ve-FFT-Uygulamalari/) | LFM/Chirp sinyal uretimi, echo simulasyonu ve FFT | Python, NumPy |
 
-- Python
-- Jupyter Notebook
-- NumPy, Matplotlib
-- Sinyal isleme (FFT, LFM)
-- Yapay Sinir Aglari
+### Yapay Sinir Aglari
+
+| Proje | Aciklama | Teknoloji |
+|-------|----------|-----------|
+| [Mantik-Kapilar-ile-Yapay-Sinir-Agi-Modeli](./Mantik-Kapilar-ile-Yapay-Sinir-Agi-Modeli/) | AND/OR/XOR mantik kapilari icin YSA | Python, Keras |
+| [Yapay-Sinir-Agi-Modelleme-L1-L2](./Yapay-Sinir-Agi-Modelleme-L1-L2/) | NumPy ile sifirdan YSA implementasyonu | Python, NumPy |
+
+### Diger
+
+| Proje | Aciklama | Teknoloji |
+|-------|----------|-----------|
+| [XOR-ile-Goruntu-Sifreleme-ve-Cozme](./XOR-ile-Goruntu-Sifreleme-ve-Cozme/) | XOR operasyonu ile goruntu sifreleme ve cozme | Python |
+
+## Kullanilan Teknolojiler
+
+- **Dil:** Python 3
+- **Derin Ogrenme:** TensorFlow / Keras
+- **Sinyal Isleme:** NumPy, SciPy, Matplotlib
+- **Gelistirme:** Jupyter Notebook, VS Code
